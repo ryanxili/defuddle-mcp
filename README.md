@@ -28,7 +28,7 @@ npm install -g defuddle-mcp
 ### Install from source
 
 ```bash
-git clone https://github.com/defuddle/defuddle-mcp.git
+git clone https://github.com/ryanxili/defuddle-mcp.git
 cd defuddle-mcp
 npm install -g .
 ```
@@ -117,19 +117,6 @@ Extract clean article content from a web page.
 }
 ```
 
-## Testing
-
-Run the test suite:
-
-```bash
-npm test
-```
-
-This tests:
-- `initialize` - Protocol handshake
-- `tools/list` - Tool discovery
-- `tools/call` - Tool execution
-
 ## API Reference
 
 ### Methods
@@ -149,7 +136,7 @@ This tests:
 
 ## License
 
-MIT © [Defuddle](https://github.com/defuddle)
+MIT © [Defuddle](https://github.com/ryanxili/defuddle-mcp)
 
 ## Related
 

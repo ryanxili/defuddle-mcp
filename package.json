@@ -1,10 +1,10 @@
 {
   "name": "defuddle-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for extracting clean article content from web pages",
   "main": "index.js",
   "bin": {
-    "defuddle-mcp": "./index.js"
+    "defuddle-mcp": "index.js"
   },
   "scripts": {
     "start": "node index.js"
@@ -14,7 +14,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ryanxili/defuddle-mcp.git"
+    "url": "git+https://github.com/ryanxili/defuddle-mcp.git"
   },
   "keywords": [
     "mcp",
@@ -24,7 +24,7 @@
     "readability",
     "web-scraper"
   ],
-  "author": "",
+  "author": "ryanxili",
   "license": "MIT",
   "files": [
     "index.js",

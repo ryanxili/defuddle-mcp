@@ -39,7 +39,7 @@ rl.on('line', async (line) => {
         id: request.id,
         result: {
           // MCP protocol version
-          protocolVersion: '2026-03-14',
+          protocolVersion: '2024-11-05',
           // Server capabilities declaration
           capabilities: {
             tools: {
